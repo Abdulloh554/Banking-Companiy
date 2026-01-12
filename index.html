@@ -1,0 +1,704 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Home</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <style>
+    /* Mobile-first responsive overrides */
+    :root{--lime:#CAFF33;--bg:#1A1A1A}
+    .container{padding-left:1rem;padding-right:1rem;box-sizing:border-box}
+    .navbar{margin:1.25rem;padding:1rem;border-radius:28px;display:flex;align-items:center;justify-content:space-between}
+    .logo img{max-width:140px;height:auto;display:block}
+    .burger{display:block}
+    nav{display:none}
+    .sign-up__login__div{display:none}
+
+    /* Stack main section blocks on small screens */
+    .section-text__img__div{display:flex;flex-direction:column;gap:1rem;align-items:center}
+    .section1-text__div,.section1-img__div,.section2-text__div,.section-box__div,.section-text__div{width:100%;margin:0;padding:0}
+    .section1-text__div img{max-width:320px;width:85%;height:auto;margin:0 auto}
+    .section1-img__div img{max-width:380px;width:92%;height:auto}
+    .section-box__div{display:block}
+    .section-box1{width:100%;display:block;margin:0 auto}
+
+    /* Make grids and cards responsive */
+    .grid{gap:1rem}
+    .grid.grid-cols-1.lg\:grid-cols-4{grid-template-columns:1fr}
+
+    /* Hide long horizontal rules on mobile to avoid layout issues */
+    hr{display:none}
+
+    /* Larger breakpoints */
+    @media (min-width:768px){
+      .section-text__img__div{flex-direction:row;align-items:flex-start;gap:2rem}
+      nav{display:block}
+      .burger{display:none}
+      .sign-up__login__div{display:flex;gap:.5rem}
+      .grid.grid-cols-1.lg\:grid-cols-4{grid-template-columns:repeat(2,1fr)}
+      hr{display:block;height:1px;background:#262626;margin:0 1rem;border:none}
+    }
+
+    @media (min-width:1280px){
+      .section-text__img__div{gap:250px}
+      .container{max-width:1300px;margin-left:auto;margin-right:auto}
+      .section1-text__div{margin-left:80px;text-align:left}
+      .section1-text__div img{margin-left:80px;margin-top:90px}
+      .section-box__div{display:flex;justify-content:space-around;align-items:flex-start}
+      .grid.grid-cols-1.lg\:grid-cols-4{grid-template-columns:repeat(4,1fr)}
+      hr{display:block}
+    }
+  </style>
+</head>
+
+<body class="bg-[#1A1A1A]">
+  <!-- header open -->
+  <header>
+    <div class="container mx-auto max-w-[1480px]">
+      <div
+        class="navbar flex justify-between mx-[20px] px-[20px] py-[20px] mt-[30px] rounded-[82px] bg-[#1C1C1C] max-w-[1596px] border-solid border-3 border-[#262626] xl:mx-[80px] `">
+        <div class="logo mt-[10px]">
+          <img src="./home page img/Logo.svg" alt="" />
+        </div>
+        <div class="burger xl:hidden">
+          <img src="./home page img/Button.png" alt="" />
+        </div>
+        <nav class="hidden xl:block">
+          <ul class="flex gap-[26px]">
+            <li
+              class="text-white text-[14px hover:bg-[#262626] px-[18px] py-[10px] hover:rounded-[82px] duration-300 ease-in cursor-pointer ">
+              <a href="./index.html">Home</a>
+            </li>
+            <li
+              class="text-white text-[14px hover:bg-[#262626] px-[18px] py-[10px] hover:rounded-[82px] duration-300 ease-in cursor-pointer">
+              <a href="./Careers.html">Careers</a>
+            </li>
+            <li
+              class="text-white text-[14px hover:bg-[#262626] px-[18px] py-[10px] hover:rounded-[82px] duration-300 ease-in cursor-pointer">
+              <a href="./About.html">About</a>
+            </li>
+            <li
+              class="text-white text-[14px hover:bg-[#262626] px-[18px] py-[10px] hover:rounded-[82px] duration-300 ease-in cursor-pointer">
+              <a href="./Security.html">Security</a>
+            </li>
+          </ul>
+        </nav>
+        <div class="sign-up__login__div hidden xl:block">
+          <button
+            class="text-white text-[14px] py-[12px] px-[24px] hover:bg-[#CAFF33] hover:rounded-[82px] hover:text-black duration-300 ease-in cursor-pointer">
+            <a href="./Sign Up.html">Sign Up</a>
+          </button>
+          <button
+            class="text-white text-[14px] py-[12px] px-[24px] hover:bg-[#CAFF33] hover:rounded-[82px] hover:text-black duration-300 ease-in cursor-pointer">
+            <a href="./Login.html">Login</a>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- header close -->
+
+  <!-- main open -->
+  <main>
+    <!-- section1 open -->
+    <section>
+      <div class="container mb-[50px] mx-auto max-w-[1300px]">
+        <div class="section-text__img__div xl:flex gap-[250px]">
+          <div class="section1-text__div">
+            <img class="mt-[50px] ml-[20px] xl:ml-[80px] xl:mt-[90px]" src="./home page img/Container.svg"
+              alt="container.svg" />
+            <p class="text-white text-[28px] mt-[20px] text-center xl:ml-[80px] xl:w-[500px]  xl:text-start xl:text-[38px] 
+                             ">
+              Welcome to YourBank Empowering Your <span class="text-[#CAFF33]">Financial</span>
+              <span class="text-[#CAFF33] block"> Journey</span>
+            </p>
+            <p
+              class=" ml-[20px] text-white text-[14px] text-center xl:flex justify-start  xl:ml-[80px] xl:w-[500px] xl:text-start ">
+              At YourBank, our mission is to provide comprehensive banking
+              solutions that empower individuals and businesses to achieve
+              their financial goals. We are committed to delivering
+              personalized and innovative services that prioritize our
+              customers' needs.
+            </p>
+            <button
+              class=" hover:scale-110 transform-gpu px-[24px] py-[14px] rounded-[82px] mt-[30px] text-white mx-auto text-center ml-[115px] bg-[#262626] flex justify-center hover:bg-[#CAFF33] hover:text-[black] duration-300 ease-in xl:flex xl:justify-start xl:ml-[80px] cursor-pointer">
+              Opeen Account
+            </button>
+          </div>
+          <div class="section1-img__div mt-[55px] flex justify-center">
+            <img src="./home page img/Container (1).svg" alt="">
+          </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- section1 close -->
+
+    <!-- section2 open -->
+    <section>
+      <div class="container mx-auto max-w-[1300px]">
+        <div class="section2-text__div mt-[70px] mb-[72px] xl:mt-[200px] xl:flex">
+          <div>
+            <p class="text-[28px] text-white text-center mb-[10px] xl:text-start xl:ml-[80px]">Our <span
+                class="text-[#CAFF33]">Products</span></p>
+            <p class="text-[14px] text-[#B3B3B3] text-center mb-[20px] xl:text-start xl:ml-[80px] xl:w-[700px]">Discover
+              a range of comprehensive and customizable banking products at YourBank, designed to suit your unique
+              financial needs and aspirations</p>
+          </div>
+          <div class="button-div bg-[#1C1C1C] border border-[#262626] rounded-[82px] w-[310px] px-[12px] py-[20px]  mx-auto 
+            xl:mt-[30px]">
+            <button
+              class="py-[10px] px-[18px] text-white hover:text-black hover:bg-[#CAFF33] hover:rounded-[82px] duration-300 ease-in cursor-pointer">For
+              Individuals</button>
+            <button
+              class="py-[10px] px-[18px] text-white hover:text-black hover:bg-[#CAFF33] hover:rounded-[82px] duration-300 ease-in cursor-pointer">For
+              Businesses</button>
+          </div>
+        </div>
+        <div class="section-box__div mb-[144px] xl:flex justify-around">
+          <div class="section-box1 mb-[30px] flex justify-center xl:justify-start">
+            <div class="">
+              <img class=" mb-4 ml-[150px]" src="./home page img/Icon Container.svg" alt="">
+              <p class="text-xl text-white mb-[12px] ml-[100px]">Checking Accounts</p>
+              <p class="text-[#B3B3B3] text-[14px] text-center ml-[40px] w-[300px] xl:ml-[40px]">Enjoy easy and
+                convenient access to your funds with our range of checking account options. Benefit from features such
+                as online and mobile banking, debit cards, and free ATM access.</p>
+            </div>
+          </div>
+          <hr class="mx-[26px] bg-[#262626 ">
+          <div class="section-box1  my-[30px] flex justify-center xl:justify-start ">
+            <div class="">
+              <img class=" mb-4 ml-[150px]" src="./home page img/Icon Container.svg" alt="">
+              <p class="text-xl text-white mb-[12px] ml-[100px]">Checking Accounts</p>
+              <p class="text-[#B3B3B3] text-[14px] text-center ml-[40px] w-[300px] xl:ml-[40px]">Enjoy easy and
+                convenient access to your funds with our range of checking account options. Benefit from features such
+                as online and mobile banking, debit cards, and free ATM access.</p>
+            </div>
+          </div>
+          <hr class="mx-[26px] bg-[#262626]">
+          <div" class="section-box1 mt-[30px] flex justify-center xl:justify-start">
+            <div class="">
+              <img class=" mb-4 ml-[150px]" src="./home page img/Icon Container.svg" alt="">
+              <p class="text-xl text-white mb-[12px] ml-[100px]">Checking Accounts</p>
+              <p class="text-[#B3B3B3] text-[14px] text-center ml-[40px]  w-[300px] xl:ml-[40px]">Enjoy easy and
+                convenient access to your funds with our range of checking account options. Benefit from features such
+                as online and mobile banking, debit cards, and free ATM access.</p>
+            </div>
+        </div>
+      </div>
+      </div>
+    </section>
+    <!-- section2 close -->
+
+    <!-- section3 open -->
+    <section>
+      <div class="container mx-auto max-w-[1300px]">
+        <div>
+          <p class="text-[28px] text-[#CAFF33] text-center mb-[10px] xl:text-start xl:ml-[80px]">Use Cases</p>
+          <p class="text-[#B3B3B3] text-center mb-[60px] xl:text-start xl:ml-[80px]">At YourBank, we cater to the
+            diverse needs of individuals and businesses alike, offering a wide range of financial solutions</p>
+        </div>
+        <div class="xl:flex">
+          <div class="section-box bg-[#1C1C1C] rounded-[20px] p-[20px] mb-[30px] h-[388px]">
+            <img class="absolute top-0 left-0" src="./home page img/Abstract Design.svg" alt="">
+            <div class="box-div1  flex gap-[10px]">
+              <div
+                class="box1 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] mb-[14px]" src="./home page img/Icon Container (2).png" alt="">
+                <p class="text-[16px] text-white   text-center">Startups and Entrepreneurs</p>
+              </div>
+              <div
+                class="box2 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] mb-[14px]" src="./home page img/Icon Container (3).png" alt="">
+                <p class="text-[16px] text-white   text-center">Startups and Entrepreneurs</p>
+              </div>
+            </div>
+            <div class="box-div1 flex gap-[10px] mt-[10px]">
+              <div
+                class="box3 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] mb-[14px]" src="./home page img/Icon Container (4).png" alt="">
+                <p class="text-[16px] text-white   text-center">Startups and Entrepreneurs</p>
+              </div>
+              <div
+                class="box4 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] mb-[14px]" src="./home page img/Icon Container (5).png" alt="">
+                <p class="text-[16px] text-white   text-center">Startups and Entrepreneurs</p>
+              </div>
+            </div>
+          </div>
+          <div class="section-text__div">
+            <div class="xl:ml-[60px]">
+              <p class="text-white text-[20px] text-center mb-[10px] xl:text-start">For Individuals</p>
+              <p class="text-[#B3B3B3] text=[14px] text-center mb-[50px] xl:text-start xl:w-[570px]">For individuals,
+                our mortgage services pave the way to homeownership, and our flexible personal loans provide vital
+                support during various life milestones. We also prioritize retirement planning, ensuring a financially
+                secure future for our customers</p>
+            </div>
+            <div class="section-box-div text-center xl:text-start xl:flex ml-[60px] gap-[100px] ">
+              <div class="box">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  78%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[60px]">
+                  Secure Retirement Planning
+                </p>
+              </div>
+              <div class="box">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  63%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[60px]">
+                  Secure Retirement Planning
+                </p>
+              </div>
+              <div class="box">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  91%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[50px] ">
+                  Secure Retirement Planning
+                </p>
+              </div>
+
+            </div>
+            <div class="button flex justify-center">
+              <button class="text-[14px]  hover:scale-110 transform-gpu text-white bg-[#262626] mb-[40px] rounded-[82px] xl:ml-[80px] py-[14px] px-[20px]
+                hover:bg-[#CAFF33] duration-300 ease-in hover:text-black cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- section3 cloce -->
+
+    <!-- section4 open -->
+
+    <section>
+      <div class="container mx-auto max-w-[1300px]">
+        <div class="xl:flex">
+          <div class="section-img ml-[10px] mb-[30px] flex justify-center xl:hidden">
+            <img class="" src="./home page img/Sub Container (2).svg" alt="">
+          </div>
+          <div class="section-text__div">
+            <div class="xl:ml-[80px]">
+              <p class="text-white text-[20px] text-center mb-[10px] xl:text-start">For Individuals</p>
+              <p class="text-[#B3B3B3] text=[14px] text-center mb-[50px] xl:text-start xl:w-[570px]">For individuals,
+                our mortgage services pave the way to homeownership, and our flexible personal loans provide vital
+                support during various life milestones. We also prioritize retirement planning, ensuring a financially
+                secure future for our customers</p>
+            </div>
+            <div class="section-box-div text-center xl:text-start xl:flex xl:ml-[80px] xl:gap-[100px] ">
+              <div class="box">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  65%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[60px]">
+                  Secure Retirement Planning
+                </p>
+              </div>
+              <div class="box">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  70%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[60px]">
+                  Secure Retirement Planning
+                </p>
+              </div>
+              <div class="box xl:mr-[60px]">
+                <p class="text-[#CAFF33] text-[40px] mb-[2px]">
+                  45%
+                </p>
+                <p class="text-[#B3B3B3] text-[14px] mb-[50px] ">
+                  Secure Retirement Planning
+                </p>
+              </div>
+
+            </div>
+            <div class="button flex justify-center">
+              <button class="text-[14px]  hover:scale-110 transform-gpu text-white bg-[#262626] mb-[40px]  rounded-[82px] xl:ml-[80px] py-[14px] px-[20px] 
+                hover:bg-[#CAFF33] duration-300 ease-in hover:text-black cursor-pointer">Learn
+                More</button>
+            </div>
+          </div>
+          <div class="section-box bg-[#1C1C1C] rounded-[20px] p-[20px]  h-[388px] mb-[20px]">
+            <img class="absolute top-0 left-0" src="./home page img/Abstract Design.svg" alt="">
+            <div class="box-div1  flex gap-[10px]">
+              <div
+                class="box1 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] " src="./home page img/Icon Container (1).png" alt="">
+                <p class="text-[16px] text-white m-[14px]   text-center">Startups and Entrepreneurs</p>
+              </div>
+              <div
+                class="box2 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] " src="./home page img/Icon Container (8).png" alt="">
+                <p class="text-[16px] text-white mt-[14px]  text-center">Startups and Entrepreneurs</p>
+              </div>
+            </div>
+            <div class="box-div1 flex gap-[10px] mt-[10px]">
+              <div
+                class="box3 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] " src="./home page img/Icon Container (7).png" alt="">
+                <p class="text-[16px] text-white mt-[14px]  text-center">Startups and Entrepreneurs</p>
+              </div>
+              <div
+                class="box4 hover:scale-110 transform-gpu hover:duration-300 ease-in  w-[154px] rounded-[12px] bg-[#1A1A1A] py-[20px] border border-[#262626] ">
+                <img class=" ml-[45px] " src="./home page img/Icon Container (6).png" alt="">
+                <p class="text-[16px] text-white mt-[14px]  text-center">Startups and Entrepreneurs</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- section4 close -->
+
+    <!-- section5 open -->
+    <section class="bg-[#1A1A1A] text-white py-20 px-4">
+  <div class="max-w-7xl mx-auto">
+    
+    <!-- Header -->
+    <div class="mb-14 max-w-3xl">
+      <h2 class="text-3xl md:text-4xl font-bold">
+        Our <span class="text-lime-400">Features</span>
+      </h2>
+      <p class="mt-4 text-gray-400 text-sm md:text-base">
+        Experience a host of powerful features at YourBank, including seamless
+        online banking, secure transactions, and personalized financial insights,
+        all designed to enhance your banking experience.
+      </p>
+    </div>
+
+    <!-- Content -->
+    <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+      
+      <!-- Left Tabs -->
+      <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 space-y-4">
+        <button class="w-full text-left px-5 py-3 rounded-full bg-[#1A1A1A] text-gray-300 hover:text-lime-400 hover:border-lime-400 border border-gray-700 transition">
+          Online Banking
+        </button>
+        <button class="w-full text-left px-5 py-3 rounded-full bg-[#1A1A1A] text-gray-300 hover:text-lime-400 hover:border-lime-400 border border-gray-700 transition">
+          Financial Tools
+        </button>
+        <button class="w-full text-left px-5 py-3 rounded-full bg-[#1A1A1A] text-gray-300 hover:text-lime-400 hover:border-lime-400 border border-gray-700 transition">
+          Customer Support
+        </button>
+      </div>
+
+      <!-- Right Cards -->
+      <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+        
+        <!-- Card -->
+        <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+          <div class="flex items-start justify-between mb-4">
+            <h3 class="text-lg font-semibold">24/7 Account Access</h3>
+            <span class="text-lime-400 text-xl">↗</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Enjoy the convenience of accessing your accounts anytime, anywhere
+            through our secure online banking platform. Check balances, transfer
+            funds, and pay bills with ease.
+          </p>
+        </div>
+
+        <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+          <div class="flex items-start justify-between mb-4">
+            <h3 class="text-lg font-semibold">Mobile Banking App</h3>
+            <span class="text-lime-400 text-xl">↗</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Stay connected to your finances on the go with our user-friendly mobile
+            banking app. Easily manage your accounts, deposit checks, and make
+            payments from your smartphone or tablet.
+          </p>
+        </div>
+
+        <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+          <div class="flex items-start justify-between mb-4">
+            <h3 class="text-lg font-semibold">Secure Transactions</h3>
+            <span class="text-lime-400 text-xl">↗</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Rest assured knowing that your transactions are protected by
+            industry-leading security measures. We employ encryption and
+            multi-factor authentication to safeguard your financial information.
+          </p>
+        </div>
+
+        <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+          <div class="flex items-start justify-between mb-4">
+            <h3 class="text-lg font-semibold">Bill Pay and Transfers</h3>
+            <span class="text-lime-400 text-xl">↗</span>
+          </div>
+          <p class="text-gray-400 text-sm leading-relaxed">
+            Save time and avoid late fees with our convenient bill pay service.
+            Set up recurring payments or make one-time transfers between your
+            accounts with just a few clicks.
+          </p>
+        </div>
+
+      </div>
+    </div>
+  </div>
+</section>
+
+    <!-- section5 close -->
+
+    <!-- section6 open -->
+<section class="bg-[#1A1A1A] text-white py-20 px-4">
+  <div class="max-w-6xl mx-auto">
+    <!-- Header -->
+    <div class="mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold">
+        <span class="text-lime-400">Frequently</span> Asked Questions
+      </h2>
+      <p class="mt-3 text-gray-400 text-sm md:text-base">
+        Still you have any questions? Contact our Team via
+        <a href="mailto:support@yourbank.com" class="text-lime-400 hover:underline">
+          support@yourbank.com
+        </a>
+      </p>
+    </div>
+
+    <!-- FAQ Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+      
+      <!-- Card -->
+      <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+        <h3 class="text-lg font-semibold mb-4">
+          How do I open an account with YourBank?
+        </h3>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Opening an account with YourBank is easy. Simply visit our website and
+          click on the “Open an Account” button. Follow the prompts, provide the
+          required information, and complete the application process. If you have
+          any questions or need assistance, our customer support team is available
+          to help.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+        <h3 class="text-lg font-semibold mb-4">
+          What documents do I need to provide to apply for a loan?
+        </h3>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          The documents required for a loan application may vary depending on the
+          type of loan. Generally, you will need identification documents, proof of
+          income, and information about the collateral (if applicable). Our loan
+          officers will guide you through the process.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+        <h3 class="text-lg font-semibold mb-4">
+          How can I access my accounts online?
+        </h3>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          Accessing your accounts online is simple and secure. Visit our website
+          and click on the “Login” button. Enter your username and password to
+          access your accounts. If you haven't registered yet, click “Enroll Now”.
+        </p>
+      </div>
+
+      <!-- Card -->
+      <div class="bg-[#1C1C1C] border border-gray-800 rounded-xl p-6 hover:border-lime-400 transition">
+        <h3 class="text-lg font-semibold mb-4">
+          Are my transactions and personal information secure?
+        </h3>
+        <p class="text-gray-400 text-sm leading-relaxed">
+          At YourBank, we prioritize security. We use industry-leading encryption
+          and multi-factor authentication to protect your data. Our systems are
+          regularly updated to stay ahead of emerging threats.
+        </p>
+      </div>
+
+    </div>
+  </div>
+    <!-- section6 close -->
+     <!-- Testimonials Section -->
+<section class="py-20 bg-[#1A1A1A]">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Header -->
+    <div class="text-center mb-14">
+      <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+        Our <span class="text-[#CAFF33]">Testimonials</span>
+      </h2>
+      <p class="text-[#B3B3B3] max-w-3xl mx-auto text-sm md:text-base">
+        Discover how YourBank has transformed lives with innovative digital
+        solutions and personalized customer service.
+      </p>
+    </div>
+
+    <!-- Testimonials Grid -->
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+
+      <!-- Card 1 -->
+      <div
+        class="bg-[#1C1C1C] border border-[#262626] rounded-2xl p-8 hover:border-[#CAFF33] transition">
+        <p class="text-[#B3B3B3] text-sm mb-8">
+          YourBank has been my trusted financial partner for years. Their
+          personalized service and innovative digital banking solutions have
+          made managing my finances a breeze.
+        </p>
+        <div class="flex items-center gap-4">
+          <div
+            class="w-12 h-12 rounded-full bg-[#CAFF33] text-black font-bold flex items-center justify-center">
+            ST
+          </div>
+          <div>
+            <h4 class="text-white font-semibold">Sara T</h4>
+            <p class="text-[#B3B3B3] text-sm">Long-term Customer</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 2 -->
+      <div
+        class="bg-[#1C1C1C] border border-[#262626] rounded-2xl p-8 hover:border-[#CAFF33] transition">
+        <p class="text-[#B3B3B3] text-sm mb-8">
+          I recently started my own business, and YourBank helped me set up
+          business accounts and secure financing. Their guidance was invaluable.
+        </p>
+        <div class="flex items-center gap-4">
+          <div
+            class="w-12 h-12 rounded-full bg-[#CAFF33] text-black font-bold flex items-center justify-center">
+            JD
+          </div>
+          <div>
+            <h4 class="text-white font-semibold">John D</h4>
+            <p class="text-[#B3B3B3] text-sm">Business Owner</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card 3 -->
+      <div
+        class="bg-[#1C1C1C] border border-[#262626] rounded-2xl p-8 hover:border-[#CAFF33] transition">
+        <p class="text-[#B3B3B3] text-sm mb-8">
+          I love the convenience of the YourBank mobile app. It allows me to stay
+          on top of my finances securely wherever I am.
+        </p>
+        <div class="flex items-center gap-4">
+          <div
+            class="w-12 h-12 rounded-full bg-[#CAFF33] text-black font-bold flex items-center justify-center">
+            EG
+          </div>
+          <div>
+            <h4 class="text-white font-semibold">Emily G</h4>
+            <p class="text-[#B3B3B3] text-sm">Mobile App User</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- CTA -->
+    <div
+      class="mt-20 bg-[#1C1C1C] border border-[#262626] rounded-3xl p-10 flex flex-col xl:flex-row items-center justify-between gap-8">
+      <div class="xl:w-2/3 text-center xl:text-left">
+        <h3 class="text-2xl md:text-3xl font-bold text-white mb-4">
+          Start your financial journey with <span class="text-[#CAFF33]">YourBank</span> today!
+        </h3>
+        <p class="text-[#B3B3B3] text-sm md:text-base">
+          Secure banking, innovative solutions, and personalized support —
+          everything you need to achieve your financial goals.
+        </p>
+      </div>
+      <button
+        class="px-8 py-4 rounded-full bg-[#CAFF33] text-black font-semibold hover:scale-105 transition">
+        Open an Account
+      </button>
+    </div>
+
+  </div>
+</section>
+<!-- Footer -->
+<footer class="bg-[#1A1A1A] border-t border-[#262626] pt-16 pb-8">
+  <div class="max-w-7xl mx-auto px-4">
+
+    <!-- Top -->
+    <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-10 mb-12">
+
+      <!-- Logo & Nav -->
+      <div>
+        <h2 class="text-3xl font-bold text-white mb-6">Your<span class="text-[#CAFF33]">Bank</span></h2>
+        <div class="flex flex-wrap gap-4">
+          <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">Home</a>
+          <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">Careers</a>
+          <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">About</a>
+          <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">Security</a>
+        </div>
+      </div>
+
+      <!-- Contact -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3 text-[#B3B3B3]">
+          <svg class="w-5 h-5 text-[#CAFF33]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5z"/>
+          </svg>
+          hello@yourbank.com
+        </div>
+
+        <div class="flex items-center gap-3 text-[#B3B3B3]">
+          <svg class="w-5 h-5 text-[#CAFF33]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+          </svg>
+          +91 91815 23 2509
+        </div>
+
+        <div class="flex items-center gap-3 text-[#B3B3B3]">
+          <svg class="w-5 h-5 text-[#CAFF33]" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+          </svg>
+          Somewhere in the World
+        </div>
+      </div>
+
+      <!-- Social -->
+      <div class="xl:text-right">
+        <h3 class="text-white font-semibold mb-4">Follow Us</h3>
+        <div class="flex xl:justify-end gap-4">
+          <a href="#" class="w-10 h-10 rounded-full bg-[#1C1C1C] border border-[#262626] flex items-center justify-center hover:bg-[#CAFF33] hover:text-black transition">
+            f
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-[#1C1C1C] border border-[#262626] flex items-center justify-center hover:bg-[#CAFF33] hover:text-black transition">
+            t
+          </a>
+          <a href="#" class="w-10 h-10 rounded-full bg-[#1C1C1C] border border-[#262626] flex items-center justify-center hover:bg-[#CAFF33] hover:text-black transition">
+            in
+          </a>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Bottom -->
+    <div class="border-t border-[#262626] pt-6 flex flex-col md:flex-row items-center justify-between gap-4">
+      <p class="text-[#B3B3B3] text-sm">
+        © YourBank. All Rights Reserved
+      </p>
+      <div class="flex gap-6 text-sm">
+        <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">Privacy Policy</a>
+        <a href="#" class="text-[#B3B3B3] hover:text-[#CAFF33] transition">Terms of Service</a>
+      </div>
+    </div>
+
+  </div>
+</footer>
+
+  </main>
+  <!-- main close -->
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init();
+  </script>
+</body>
+
+</html>

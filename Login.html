@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  </head>
+  <body class="bg-[#1A1A1A] min-h-screen flex items-center justify-center">
+    <div class="w-full max-w-md mx-auto p-4">
+      <div class="bg-[#0F0F0F] border border-[#262626] rounded-3xl p-6 md:p-8 shadow-lg">
+        <div class="flex items-center gap-4 mb-6">
+          <img src="./home page img/Logo.svg" alt="logo" class="w-12 h-12" />
+          <h1 class="text-2xl md:text-3xl font-bold text-white">Welcome back</h1>
+        </div>
+
+        <form id="loginForm" class="space-y-4" novalidate>
+          <div>
+            <label for="email" class="sr-only">Email</label>
+            <input id="email" name="email" type="email" placeholder="Email" required
+              class="w-full bg-[#1A1A1A] border border-[#262626] rounded-lg px-4 py-3 text-white placeholder-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-lime-400" />
+            <p id="emailError" class="text-sm text-red-500 mt-1 hidden"></p>
+          </div>
+
+          <div>
+            <label for="password" class="sr-only">Password</label>
+            <div class="relative">
+              <input id="password" name="password" type="password" placeholder="Password" required
+                class="w-full bg-[#1A1A1A] border border-[#262626] rounded-lg px-4 py-3 pr-12 text-white placeholder-[#6B6B6B] focus:outline-none focus:ring-2 focus:ring-lime-400" />
+              <button type="button" id="togglePw"
+                class="absolute right-2 top-1/2 -translate-y-1/2 text-sm text-[#B3B3B3] hover:text-white">Show</button>
+            </div>
+            <p id="passwordError" class="text-sm text-red-500 mt-1 hidden"></p>
+          </div>
+
+          <div class="flex items-center justify-between text-sm text-[#B3B3B3]">
+            <label class="flex items-center gap-2">
+              <input id="remember" type="checkbox" class="h-4 w-4 text-lime-400 bg-[#1A1A1A] border-[#262626] rounded" />
+              <span>Remember me</span>
+            </label>
+            <a href="#" class="text-[#CAFF33] hover:underline">Forgot?</a>
+          </div>
+
+          <button id="submitBtn" type="submit"
+            class="w-full mt-3 bg-[#262626] hover:bg-[#CAFF33] hover:text-black text-white py-3 rounded-full font-semibold transition">Sign in</button>
+
+          <div id="successMsg" class="mt-4 text-sm text-[#CAFF33] hidden">Logged in (demo).</div>
+        </form>
+      </div>
+    </div>
+
+    <script>
+      const email = document.getElementById('email');
+      const password = document.getElementById('password');
+      const form = document.getElementById('loginForm');
+      const emailError = document.getElementById('emailError');
+      const passwordError = document.getElementById('passwordError');
+      const successMsg = document.getElementById('successMsg');
+      const togglePw = document.getElementById('togglePw');
+
+      function validateEmail(value) {
+        const re = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+        return re.test(value);
+      }
+
+      togglePw.addEventListener('click', () => {
+        if (password.type === 'password') {
+          password.type = 'text';
+          togglePw.textContent = 'Hide';
+        } else {
+          password.type = 'password';
+          togglePw.textContent = 'Show';
+        }
+      });
+
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        let ok = true;
+        emailError.classList.add('hidden');
+        passwordError.classList.add('hidden');
+        successMsg.classList.add('hidden');
+
+        if (!validateEmail(email.value.trim())) {
+          emailError.textContent = 'Please enter a valid email';
+          emailError.classList.remove('hidden');
+          ok = false;
+        }
+        if (password.value.trim().length < 6) {
+          passwordError.textContent = 'Password must be 6+ characters';
+          passwordError.classList.remove('hidden');
+          ok = false;
+        }
+        if (!ok) return;
+
+        // Simulate success (replace with real auth logic)
+        successMsg.classList.remove('hidden');
+        successMsg.textContent = 'Login successful (demo)';
+      });
+    </script>
+  </body>
+</html>
